@@ -1,0 +1,12 @@
+,precision,recall,f1-score,support
+Data Analyst,1.0,1.0,1.0,7.0
+Data Scientist,1.0,1.0,1.0,7.0
+DevOps Engineer,1.0,1.0,1.0,7.0
+Frontend Developer,1.0,1.0,1.0,7.0
+Full Stack Developer,1.0,1.0,1.0,7.0
+Java Developer,1.0,1.0,1.0,7.0
+Python Developer,1.0,1.0,1.0,7.0
+Software Tester,1.0,1.0,1.0,7.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,56.0
+weighted avg,1.0,1.0,1.0,56.0

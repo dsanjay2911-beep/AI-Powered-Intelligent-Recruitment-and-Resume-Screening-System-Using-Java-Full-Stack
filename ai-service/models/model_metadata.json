@@ -1,0 +1,28 @@
+{
+  "model_name": "TalentIQ Resume Category Classifier",
+  "algorithm": "TF-IDF Vectorizer + Logistic Regression",
+  "model_version": "tfidf-logreg-v1.0",
+  "dataset_source": "Synthetic academic demonstration dataset (training/prepare_dataset.py)",
+  "dataset_size": 280,
+  "training_samples": 224,
+  "testing_samples": 56,
+  "supported_categories": [
+    "Data Analyst",
+    "Data Scientist",
+    "DevOps Engineer",
+    "Frontend Developer",
+    "Full Stack Developer",
+    "Java Developer",
+    "Python Developer",
+    "Software Tester"
+  ],
+  "trained_at": "2026-12-29T09:29:12.104628+00:00",
+  "metrics": {
+    "accuracy": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0,
+    "f1_macro": 1.0
+  },
+  "limitations": "Trained on a synthetic academic dataset. Measured accuracy reflects performance on synthetic held-out samples only and does NOT represent real-world hiring performance."
+}
